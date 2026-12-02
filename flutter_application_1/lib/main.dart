@@ -17,8 +17,8 @@ class MyApp extends StatelessWidget {
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
       //home: const MyHomePage(title: 'Flutter Demo Home Page'),
-      //home: HomePage()
-      home: MainPageWidget(),
+      home: HomePage()
+      //home: MainPageWidget(),
     );
   }
 }
